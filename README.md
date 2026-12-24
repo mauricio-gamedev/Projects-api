@@ -43,7 +43,7 @@ Activate the virtual environment:
 source .venv/bin/activate
 
 # Windows PowerShell
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 ```
 
 Install the package and development dependencies:
