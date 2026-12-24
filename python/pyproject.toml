@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "projects-api-agents"
+version = "0.1.0"
+description = "OpenAI Agents SDK starter for Python"
+requires-python = ">=3.10"
+dependencies = [
+    "openai-agents>=0.29.0,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
